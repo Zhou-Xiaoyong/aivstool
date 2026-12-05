@@ -181,8 +181,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aivstool.com/blog/ai-christmas-card-notes-forty-recipients</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aivstool.com/blog/ai-christmas-card-print-resolution</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -506,7 +512,7 @@
   </url>
   <url>
     <loc>https://aivstool.com/blog/is-claude-pro-worth-it</loc>
-    <lastmod>2026-08-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -542,7 +548,7 @@
   </url>
   <url>
     <loc>https://aivstool.com/compare/chatgpt-vs-claude</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
